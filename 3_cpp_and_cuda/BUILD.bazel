@@ -1,0 +1,15 @@
+load("@rules_cc//cc:defs.bzl", "cc_binary")
+load("@rules_cuda//cuda:defs.bzl", "cuda_library")
+
+cuda_library(
+    name = "gpu_lib",
+    srcs = ["cuda/gpu_lib.cu"],
+    hdrs = ["cuda/gpu_lib.h"],
+    visibility = ["//visibility:public"],
+)
+
+cc_binary(
+    name = "cpp_and_cuda",
+    srcs = ["src/main.cpp"],
+    deps = [":gpu_lib"],
+)

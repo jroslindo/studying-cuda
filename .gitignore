@@ -1,0 +1,19 @@
+# Bazel outputs
+bazel-*
+
+# Bazel module lockfiles
+MODULE.bazel.lock
+
+# Windows binaries and build byproducts
+*.exe
+*.dll
+*.lib
+*.exp
+*.obj
+*.pdb
+
+# Visual Studio local files
+.vs/
+*.user
+*.suo
+AGENTS.md

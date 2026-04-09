@@ -1,0 +1,4 @@
+common --enable_bzlmod
+build --@rules_cuda//cuda:compiler=nvcc
+build --flag_alias=cuda_archs=@rules_cuda//cuda:archs
+build --repo_env=BAZEL_VC=D:\VisualStudio\VC
